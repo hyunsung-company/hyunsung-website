@@ -3,7 +3,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="naver-site-verification" content="660546dde9fffa55487817defe7d7abbffc35b52" />
 <title>현성기업 | HYUN SUNG Co., Ltd.</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Bebas+Neue&display=swap" rel="stylesheet">
 <style>
@@ -27,7 +26,7 @@ header {
   background: rgba(10,22,40,0.97);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid rgba(255,255,255,0.06);
-  height: 70px;
+  height: 94px;
 }
 .header-inner {
   max-width: 1400px; margin: 0 auto; padding: 0 40px;
@@ -39,22 +38,22 @@ header {
   display: flex; align-items: center; justify-content: center;
   font-family: 'Bebas Neue'; color: white; font-size: 20px;
 }
-.logo-text .en { font-family: 'Bebas Neue'; color: white; font-size: 26px; letter-spacing: 3px; display: block; }
-.logo-text .kr { font-family: 'Noto Sans KR'; color: white; font-size: 13px; letter-spacing: 2px; font-weight: 500; display: block; }
+.logo-text .en { font-family: 'Bebas Neue'; color: white; font-size: 18px; letter-spacing: 2px; display: block; }
+.logo-text .kr { color: var(--gray); font-size: 10px; letter-spacing: 3px; font-weight: 300; }
 
 /* MEGA MENU */
 nav { display: flex; gap: 4px; align-items: center; height: 100%; }
 .nav-item { position: relative; height: 100%; display: flex; align-items: center; }
 .nav-link {
   color: rgba(255,255,255,0.75); text-decoration: none;
-  font-family: 'Bebas Neue'; font-size: 18px; letter-spacing: 1.5px;
+  font-size: 13px; font-weight: 500; letter-spacing: 0.5px;
   padding: 0 18px; height: 100%; display: flex; align-items: center;
   transition: color 0.2s; white-space: nowrap;
   border-bottom: 2px solid transparent;
 }
 .nav-link:hover, .nav-link.active { color: white; border-bottom-color: var(--accent); }
 .dropdown {
-  position: absolute; top: 70px; left: 0;
+  position: absolute; top: 94px; left: 0;
   background: white; border-top: 2px solid var(--accent);
   box-shadow: 0 8px 24px rgba(0,0,0,0.12);
   min-width: 160px; z-index: 999;
@@ -73,13 +72,13 @@ nav { display: flex; gap: 4px; align-items: center; height: 100%; }
 .nav-cta {
   background: var(--accent); color: white !important;
   padding: 9px 20px; border-radius: 4px; margin-left: 12px;
-  font-family: 'Bebas Neue'; font-size: 18px; letter-spacing: 1.5px; border-bottom: none !important;
+  font-size: 12px; letter-spacing: 1px; border-bottom: none !important;
 }
 .nav-cta:hover { background: #c9541a !important; }
 
 /* PAGE HERO */
 .page-hero {
-  margin-top: 70px;
+  margin-top: 94px;
   background: linear-gradient(135deg, var(--navy) 0%, #0e2040 100%);
   padding: 60px 40px;
   position: relative; overflow: hidden;
@@ -99,7 +98,7 @@ nav { display: flex; gap: 4px; align-items: center; height: 100%; }
 /* SUB NAV */
 .sub-nav {
   background: white; border-bottom: 1px solid var(--border);
-  position: sticky; top: 70px; z-index: 100;
+  position: sticky; top: 94px; z-index: 100;
 }
 .sub-nav-inner {
   max-width: 1400px; margin: 0 auto; padding: 0 40px;
@@ -142,9 +141,252 @@ footer { background: #060f1c; padding: 60px 40px 40px; color: rgba(255,255,255,0
 
 /* HERO MAIN */
 #main-hero {
+  position: relative; height: 100vh; background: var(--navy);
+  overflow: hidden; display: flex; align-items: center; padding: 0 40px;
+  margin-top: 94px;
+}
+.hero-bg {
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse 60% 60% at 80% 50%, rgba(28,46,74,0.9) 0%, transparent 70%),
+    linear-gradient(135deg, var(--navy) 40%, #0e2040 100%);
+}
+.hero-grid {
+  position: absolute; inset: 0;
+  background-image: linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+.hero-content { position: relative; z-index: 2; max-width: 700px; }
+.hero-tag {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(232,96,28,0.15); border: 1px solid rgba(232,96,28,0.3);
+  color: var(--accent); font-size: 11px; letter-spacing: 3px; text-transform: uppercase;
+  padding: 6px 14px; border-radius: 2px; margin-bottom: 28px;
+}
+.hero-title { font-family: 'Bebas Neue'; font-size: clamp(56px, 8vw, 100px); color: white; line-height: 0.92; letter-spacing: 2px; }
+.hero-title .hs { color: var(--accent); }
+.hero-sub { margin-top: 24px; font-size: 15px; color: rgba(255,255,255,0.55); line-height: 1.8; font-weight: 300; max-width: 480px; }
+.hero-btns { margin-top: 40px; display: flex; gap: 16px; }
+.btn-primary { background: var(--accent); color: white; padding: 14px 32px; border-radius: 4px; text-decoration: none; font-size: 13px; font-weight: 500; transition: background 0.2s; }
+.btn-primary:hover { background: #c9541a; }
+.btn-outline { border: 1px solid rgba(255,255,255,0.25); color: rgba(255,255,255,0.8); padding: 14px 32px; border-radius: 4px; text-decoration: none; font-size: 13px; transition: all 0.2s; }
+.btn-outline:hover { border-color: white; color: white; }
+.hero-stats { position: absolute; right: 40px; bottom: 80px; display: flex; gap: 48px; }
+.stat-num { font-family: 'Bebas Neue'; font-size: 44px; color: white; line-height: 1; }
+.stat-num span { color: var(--accent); font-size: 28px; }
+.stat-label { color: var(--gray); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; margin-top: 4px; }
+
+/* PRODUCT CARDS */
+.card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 32px; }
+.card {
+  border: 1px solid var(--border); border-radius: 8px; overflow: hidden;
+  transition: box-shadow 0.3s, transform 0.3s; text-decoration: none; color: var(--text);
+}
+.card:hover { box-shadow: 0 16px 40px rgba(0,0,0,0.1); transform: translateY(-4px); }
+.card-thumb {
+  height: 180px; background: var(--steel);
+  display: flex; align-items: center; justify-content: center; font-size: 56px;
+}
+.card-body { padding: 24px; }
+.card-tag { display: inline-block; background: rgba(232,96,28,0.1); color: var(--accent); font-size: 10px; letter-spacing: 2px; text-transform: uppercase; padding: 4px 10px; border-radius: 2px; margin-bottom: 10px; }
+.card-body h3 { font-size: 17px; font-weight: 600; margin-bottom: 8px; color: var(--navy); }
+.card-body p { font-size: 13px; color: #6a7a90; line-height: 1.7; }
+
+/* TABLE */
+.info-table { width: 100%; border-collapse: collapse; margin-top: 24px; }
+.info-table th, .info-table td { padding: 14px 20px; border: 1px solid var(--border); font-size: 14px; text-align: left; }
+.info-table th { background: var(--light); color: var(--navy); font-weight: 600; width: 180px; }
+
+/* TIMELINE */
+.timeline { margin-top: 32px; }
+.timeline-year { font-family: 'Bebas Neue'; font-size: 36px; color: var(--accent); margin-bottom: 12px; margin-top: 32px; }
+.timeline-item { display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--border); align-items: flex-start; }
+.timeline-month { font-size: 13px; font-weight: 600; color: var(--navy); min-width: 40px; }
+.timeline-content { font-size: 13px; color: #5a6a80; line-height: 1.6; }
+
+/* CONTACT FORM */
+.contact-form { max-width: 700px; }
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; font-size: 13px; font-weight: 600; color: var(--navy); margin-bottom: 8px; }
+.form-group input, .form-group select, .form-group textarea {
+  width: 100%; padding: 12px 16px; border: 1px solid var(--border);
+  border-radius: 4px; font-size: 14px; font-family: inherit;
+  transition: border-color 0.2s; outline: none;
+}
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--accent); }
+.form-group textarea { height: 160px; resize: vertical; }
+.form-submit {
+  background: var(--accent); color: white; border: none;
+  padding: 14px 40px; border-radius: 4px; font-size: 14px;
+  cursor: pointer; transition: background 0.2s; font-family: inherit;
+}
+.form-submit:hover { background: #c9541a; }
+
+/* INFO BOXES */
+.info-box-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 32px; }
+.info-box { background: var(--light); border-radius: 8px; padding: 28px; border-left: 3px solid var(--accent); }
+.info-box h4 { font-size: 15px; font-weight: 700; color: var(--navy); margin-bottom: 12px; }
+.info-box p, .info-box li { font-size: 13px; color: #5a6a80; line-height: 1.8; }
+.info-box ul { padding-left: 16px; }
+
+/* POLICY */
+.policy-box { background: var(--light); border-radius: 8px; padding: 40px; margin-top: 24px; border: 1px solid var(--border); }
+.policy-box h3 { font-size: 18px; font-weight: 700; color: var(--navy); margin-bottom: 16px; text-align: center; }
+.policy-box p { font-size: 14px; color: var(--text); line-height: 2; margin-bottom: 16px; }
+.policy-box .policy-item { margin-bottom: 20px; }
+.policy-box .policy-item h4 { font-size: 14px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+.policy-box .policy-item li { font-size: 13px; color: #5a6a80; line-height: 1.8; list-style: none; padding-left: 12px; }
+.policy-box .policy-item li::before { content: '- '; color: var(--accent); }
+.policy-sign { text-align: right; margin-top: 32px; font-size: 14px; color: var(--navy); font-weight: 600; }
+
+/* RECRUIT */
+.recruit-section { margin-bottom: 48px; }
+.talent-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 24px; }
+.talent-card { background: var(--navy); border-radius: 8px; padding: 28px 20px; text-align: center; }
+.talent-num { font-family: 'Bebas Neue'; font-size: 36px; color: var(--accent); }
+.talent-title { color: white; font-size: 15px; font-weight: 600; margin: 8px 0; }
+.talent-desc { color: rgba(255,255,255,0.45); font-size: 12px; line-height: 1.6; }
+.edu-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 24px; }
+.edu-card { border: 1px solid var(--border); border-radius: 8px; padding: 24px; }
+.edu-icon { font-size: 32px; margin-bottom: 12px; }
+.edu-card h4 { font-size: 14px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+.edu-card p { font-size: 13px; color: #6a7a90; line-height: 1.6; }
+
+/* CYBER */
+.cyber-flow { display: flex; align-items: center; gap: 0; margin: 32px 0; flex-wrap: wrap; }
+.cyber-step { background: var(--navy); color: white; padding: 16px 24px; font-size: 13px; font-weight: 500; text-align: center; flex: 1; min-width: 100px; }
+.cyber-arrow { color: var(--accent); font-size: 20px; padding: 0 8px; }
+.cyber-box { background: var(--light); border-radius: 8px; padding: 28px; margin-bottom: 20px; border-left: 4px solid var(--navy); }
+.cyber-box h4 { font-size: 14px; font-weight: 700; color: var(--navy); margin-bottom: 12px; padding: 6px 14px; background: var(--navy); color: white; display: inline-block; border-radius: 3px; }
+.cyber-box li { font-size: 13px; color: #5a6a80; line-height: 1.8; list-style: none; padding-left: 12px; }
+.cyber-box li::before { content: '✗ '; color: var(--accent); }
+
+/* MAP */
+.map-container { background: var(--navy); border-radius: 8px; height: 360px; display: flex; align-items: center; justify-content: center; margin-bottom: 32px; position: relative; overflow: hidden; }
+.map-placeholder { text-align: center; color: rgba(255,255,255,0.4); }
+.map-placeholder p { font-size: 14px; margin-top: 8px; }
+
+/* MOBILE */
+@media (max-width: 900px) {
+  nav { display: none; }
+  .card-grid, .info-box-grid, .talent-grid, .edu-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .hero-stats { display: none; }
+  .content-wrap { padding: 40px 20px; }
+}
+</style>
+<link rel="stylesheet" href="header.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="util">
+    <a href="company-location.html">찾아오시는길</a>
+    <a href="cyber.html">사이버신문고</a>
+    <span class="lang"><a class="on" href="#">KO</a><span>|</span><a href="#">EN</a></span>
+  </div>
+  <div class="header-inner">
+    <a class="logo" href="index.html">
+      <img src="images/logo-mark.png" alt="현성기업 로고">
+      <div class="logo-text"><span class="en">HYUN SUNG</span><span class="kr">현성기업(주)</span></div>
+    </a>
+    <nav>
+      <div class="nav-item"><a class="nav-link" href="company.html">회사소개</a>
+        <div class="dropdown"><span class="dd-title">회사소개</span>
+          <a href="company.html">인사말</a><a href="company-cert.html">주요인증서현황</a><a href="company-sites.html">사업장현황</a><a href="company-history.html">연혁</a><a href="company-org.html">조직구성</a><a href="company-location.html">찾아오시는길</a>
+        </div></div>
+      <div class="nav-item"><a class="nav-link" href="product.html">제품</a>
+        <div class="dropdown"><span class="dd-title">제품</span>
+          <a href="product-rail.html">철도차량 부품</a><a href="product-defense.html">방산 부품</a><a href="product-plant.html">산업플랜트</a>
+        </div></div>
+      <div class="nav-item"><a class="nav-link" href="equipment.html">장비</a>
+        <div class="dropdown"><span class="dd-title">장비</span>
+          <a href="equipment-press.html">프레스</a><a href="equipment-laser.html">레이저</a><a href="equipment-welding.html">용접 및 기타장비</a>
+        </div></div>
+            <div class="nav-item"><a class="nav-link" href="rd.html">R&amp;D</a></div>
+            <div class="nav-item"><a class="nav-link" href="ethics.html">지속가능경영</a>
+        <div class="dropdown"><span class="dd-title">지속가능경영</span>
+          <a href="ethics.html">윤리경영</a><a href="esg.html">ESG경영</a><a href="safety.html">안전/보건경영</a><a href="coexistence.html">상생경영</a><a href="environment.html">환경경영</a><a href="cyber.html">사이버신문고</a>
+        </div></div>
+      <div class="nav-item"><a class="nav-link" href="recruit.html">인재채용</a></div>
+    </nav>
+    <div class="quick">
+      <a href="contact.html"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>방문예약</a>
+      <a href="contact.html"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>문의하기</a>
+    </div>
+    <button class="menu-btn" aria-label="메뉴" onclick="this.closest('header').classList.toggle('open')"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  </div>
+</header>
+
+<!-- MAIN HERO -->
+<section id="main-hero">
+
+  <!-- 전체화면 슬라이드 배경 -->
+  <div class="slider-bg">
+    <div class="slide active" style="background-image:url('images/slide1.jpg')"></div>
+    <div class="slide" style="background-image:url('images/slide2.jpg')"></div>
+    <div class="slide" style="background-image:url('images/slide3.jpg')"></div>
+  </div>
+  <!-- 왼쪽 어두운 오버레이 (글자 가독성) -->
+  <div class="hero-overlay"></div>
+
+  <!-- 왼쪽 콘텐츠 -->
+  <div class="hero-content">
+    <div class="hero-tag">
+      <span class="dot-accent"></span>
+      전문적인 산업기계 생산
+    </div>
+    <h1 class="hero-title">
+      <span class="hs">HYUN</span><br>SUNG
+    </h1>
+    <p class="hero-sub">
+      철도차량, 방산, 제철설비, 선박부품 및 산업기계를<br>
+      전문적으로 생산하며 "고객감동"을 실현할 것을 약속드립니다.
+    </p>
+    <div class="hero-btns">
+      <a href="product.html" class="btn-primary">제품 보기</a>
+      <a href="contact.html" class="btn-outline">상담 문의</a>
+    </div>
+    <!-- 인디케이터 -->
+    <div class="slider-dots">
+      <span class="sdot active" onclick="goSlide(0)"></span>
+      <span class="sdot" onclick="goSlide(1)"></span>
+      <span class="sdot" onclick="goSlide(2)"></span>
+      <span class="pause-btn" onclick="togglePause()" id="pauseBtn">❚❚</span>
+    </div>
+  </div>
+
+  <!-- 하단 통계 -->
+  <div class="hero-stats">
+    <div class="stat-item">
+      <div class="stat-num">30<span>+</span></div>
+      <div class="stat-label">YEARS OF HISTORY</div>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <div class="stat-num">3<span>+</span></div>
+      <div class="stat-label">BUSINESS SECTORS</div>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <div class="stat-num">ISO</div>
+      <div class="stat-label">QUALITY CERTIFIED</div>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <div class="stat-num">GIMHAE</div>
+      <div class="stat-label">GYEONGNAM, KOREA</div>
+    </div>
+  </div>
+
+</section>
+
+<style>
+#main-hero {
   position: relative;
-  height: calc(100vh - 70px);
-  margin-top: 70px;
+  height: calc(100vh - 94px);
+  margin-top: 94px;
   overflow: hidden;
   display: flex;
   align-items: center;
@@ -264,7 +506,7 @@ footer { background: #060f1c; padding: 60px 40px 40px; color: rgba(255,255,255,0
 }
 .pause-btn:hover { color: white; }
 
-/* 하단 통계 */
+/* 하단 통계 - 화면 안에서 보이게 위로 */
 .hero-stats {
   position: absolute;
   bottom: 0; left: 0; right: 0;
@@ -305,409 +547,19 @@ footer { background: #060f1c; padding: 60px 40px 40px; color: rgba(255,255,255,0
   background: rgba(255,255,255,0.12);
 }
 
-/* PRODUCT CARDS */
-.card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 32px; }
-.card {
-  border: 1px solid var(--border); border-radius: 8px; overflow: hidden;
-  transition: box-shadow 0.3s, transform 0.3s; text-decoration: none; color: var(--text);
-}
-.card:hover { box-shadow: 0 16px 40px rgba(0,0,0,0.1); transform: translateY(-4px); }
-.card-thumb {
-  height: 180px; background: var(--steel);
-  display: flex; align-items: center; justify-content: center; font-size: 56px;
-}
-.card-body { padding: 24px; }
-.card-tag { display: inline-block; background: rgba(232,96,28,0.1); color: var(--accent); font-size: 10px; letter-spacing: 2px; text-transform: uppercase; padding: 4px 10px; border-radius: 2px; margin-bottom: 10px; }
-.card-body h3 { font-size: 17px; font-weight: 600; margin-bottom: 8px; color: var(--navy); }
-.card-body p { font-size: 13px; color: #6a7a90; line-height: 1.7; }
-
-/* INFO BOXES */
-.info-box-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 32px; }
-.info-box { background: var(--light); border-radius: 8px; padding: 28px; border-left: 3px solid var(--accent); }
-.info-box h4 { font-size: 15px; font-weight: 700; color: var(--navy); margin-bottom: 12px; }
-.info-box p, .info-box li { font-size: 13px; color: #5a6a80; line-height: 1.8; }
-.info-box ul { padding-left: 16px; }
-
-/* TABLE */
-.info-table { width: 100%; border-collapse: collapse; margin-top: 24px; }
-.info-table th, .info-table td { padding: 14px 20px; border: 1px solid var(--border); font-size: 14px; text-align: left; }
-.info-table th { background: var(--light); color: var(--navy); font-weight: 600; width: 180px; }
-
-/* RECRUIT */
-.talent-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 24px; }
-.talent-card { background: var(--navy); border-radius: 8px; padding: 28px 20px; text-align: center; }
-.talent-num { font-family: 'Bebas Neue'; font-size: 36px; color: var(--accent); }
-.talent-title { color: white; font-size: 15px; font-weight: 600; margin: 8px 0; }
-.talent-desc { color: rgba(255,255,255,0.45); font-size: 12px; line-height: 1.6; }
-.edu-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 24px; }
-.edu-card { border: 1px solid var(--border); border-radius: 8px; padding: 24px; }
-.edu-icon { font-size: 32px; margin-bottom: 12px; }
-.edu-card h4 { font-size: 14px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
-.edu-card p { font-size: 13px; color: #6a7a90; line-height: 1.6; }
-
-/* TIMELINE */
-.timeline { margin-top: 32px; }
-.timeline-year { font-family: 'Bebas Neue'; font-size: 36px; color: var(--accent); margin-bottom: 12px; margin-top: 32px; }
-.timeline-item { display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--border); align-items: flex-start; }
-.timeline-month { font-size: 13px; font-weight: 600; color: var(--navy); min-width: 40px; }
-.timeline-content { font-size: 13px; color: #5a6a80; line-height: 1.6; }
-
-
-/* PC용 방문예약 버튼 디자인 (오렌지색 채움 스타일) */
-.nav-cta-outline {
-  background: var(--accent) !important;
-  color: white !important;
-  padding: 9px 20px; 
-  border-radius: 4px; 
-  margin-left: 12px;
-  font-family: 'Bebas Neue', sans-serif; 
-  font-size: 18px; 
-  letter-spacing: 1.5px;
-  border-bottom: none !important; 
-  border: none !important;
-  transition: all .2s;
-  display: flex;
-  align-items: center;
-  white-space: nowrap;
-  text-decoration: none;
-}
-.nav-cta-outline:hover { 
-  background: #c9541a !important; 
-}
-
-/* 💡 모바일 화면용 (상단 헤더 전용 방문예약 버튼 스타일) */
-.mobile-top-btn {
-  display: none; /* 평소(PC)에는 숨김 */
-}
-
-@media (max-width: 900px) { 
-  /* 모바일 상단 헤더에 강제로 오렌지색 버튼 띄우기 */
-  .mobile-top-btn {
-    display: flex !important;
-    position: absolute;
-    right: 70px; /* 오른쪽 삼선 버튼과 [상담문의] 왼쪽에 배치 */
-    top: 17px;
-    background: var(--accent);
-    color: white;
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: 500;
-    padding: 7px 14px;
-    border-radius: 4px;
-    white-space: nowrap;
-    z-index: 1001; /* 삼선 버튼과 겹치지 않게 레이어 순서 지정 */
-  }
-  
-  /* 모바일 내부 메뉴창 안에 들어갈 방문예약 버튼 스타일 */
-  .mobile-menu-inner .nav-cta-outline,
-  #mobileMenu .nav-cta-outline {
-    background: var(--accent) !important;
-    color: white !important;
-    padding: 12px 20px !important;
-    margin: 10px 20px !important; /* 메뉴 안에서 다른 버튼들과 간격 유지 */
-    border-radius: 4px !important;
-    display: block !important;
-    text-align: center;
-    font-size: 16px !important;
-  }
-}
-  
-/* MOBILE */
-@media (max-width: 900px) {
-  nav { display: none; }
-  .card-grid, .info-box-grid, .talent-grid, .edu-grid { grid-template-columns: 1fr; }
-  .footer-grid { grid-template-columns: 1fr 1fr; }
-  .content-wrap { padding: 40px 20px; }
-
-  /* 헤더 로고 */
-  .logo-text .kr { font-size: 11px; letter-spacing: 1px; }
-
-
-
-  
-
-
-/* 히어로 */
-  .hero-content { padding: 0 24px; margin-bottom: 100px; }
-  .hero-title { font-size: 64px; }
-  .hero-sub { font-size: 13px; }
-  
-  /* 💡 모바일에서 3개의 버튼이 한 줄로 이쁘게 정렬되도록 제어 */
-  .hero-btns {
-    display: flex !important;
-    gap: 6px !important;              /* 버튼 사이의 간격을 좁힙니다 */
-    width: 100% !important;
-  }
-  .hero-btns .btn-primary,
-  .hero-btns .btn-outline { 
-    flex: 1 !important;               /* 버튼들이 가로폭을 균등하게 나눠 가집니다 */
-    padding: 11px 4px !important;     /* 글자가 깨지지 않게 좌우 여백 조정 */
-    font-size: 11.5px !important;     /* 모바일 화면용 글자 크기 */
-    white-space: nowrap !important;   /* 줄바꿈 금지 */
-    text-align: center !important;
-  }
-
-  /* 💡 PC에는 없고, 오직 모바일 화면에서만 [방문예약] 버튼을 강제로 만들어내는 코드 */
-  .hero-btns::after {
-    content: "방문예약" !important;   /* 강제로 글자를 집어넣습니다 */
-    flex: 1 !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    border: 1px solid rgba(255,255,255,0.4) !important;
-    color: rgba(255,255,255,0.85) !important;
-    border-radius: 4px !important;
-    font-size: 11.5px !important;
-    font-weight: 500 !important;
-    cursor: pointer !important;
-  }
-
-
-
-
-  
-
-  /* 통계바 - 모바일에서 2x2 그리드로 */
-  .hero-stats {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    height: auto;
-    padding: 12px 0;
-  }
-  .stat-item { padding: 10px 16px; }
-  .stat-num { font-size: 28px; }
-  .stat-label { font-size: 9px; }
-  .stat-divider { display: none; }
-
-  /* 납품현황 사진 - 모바일에서 1열 */
-  div[style*="grid-template-columns:repeat(3"] {
-    grid-template-columns: 1fr !important;
-  }
-
-  /* 장비 카드 - 모바일에서 세로 */
-  .equipment-item {
-    flex-direction: column !important;
-  }
-  .equipment-item img {
-    width: 100% !important;
-    height: 200px !important;
-  }
-
-  /* 사업장/RD 사진 카드 */
-  div[style*="display:flex;gap:32px"] {
-    flex-direction: column !important;
-  }
-  div[style*="display:flex;gap:32px"] img {
-    width: 100% !important;
-    height: 220px !important;
+@media (max-width: 768px) {
+  .hero-content { padding: 0 32px; }
+  .hero-title { font-size: 72px; }
+  .stat-item { padding: 0 24px; }
+  .hero-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(8,16,32,0.7) 0%,
+      rgba(8,16,32,0.5) 100%
+    );
   }
 }
 </style>
-<link rel="alternate" hreflang="ko" href="https://www.hskiup.co.kr/">
-<link rel="alternate" hreflang="en" href="https://www.hskiup.co.kr/en/">
-<link rel="alternate" hreflang="x-default" href="https://www.hskiup.co.kr/">
-<link rel="stylesheet" href="lang.css?v=20">
-</head>
-<body>
-
-<!-- HEADER -->
-<header>
-  <div class="header-inner">
-    <a class="logo" href="index.html">
-      <img src="images/logo-mark.png" alt="현성기업 로고" style="width:44px;height:44px;object-fit:contain;background:white;border-radius:6px;padding:2px;flex-shrink:0;">
-      <div class="logo-text">
-        <span class="en">HYUN SUNG</span>
-        <span class="kr">현성기업(주)</span>
-      </div>
-    </a>
-    <nav>
-      <div class="nav-item">
-        <a class="nav-link" href="company.html">회사소개</a>
-        <div class="dropdown">
-          <a href="company.html">인사말</a>
-          <a href="company-cert.html">주요인증서현황</a>
-          <a href="company-sites.html">사업장현황</a>
-          <a href="company-history.html">연혁</a>
-          <a href="company-org.html">조직구성</a>
-          <a href="company-location.html">찾아오시는길</a>
-        </div>
-      </div>
-      <div class="nav-item">
-        <a class="nav-link" href="product.html">제품</a>
-        <div class="dropdown">
-          <a href="product-rail.html">철도차량 부품</a>
-          <a href="product-defense.html">방산 부품</a>
-          <a href="product-plant.html">산업플랜트</a>
-          <a href="product-etc.html">기타</a>
-        </div>
-      </div>
-      <div class="nav-item">
-        <a class="nav-link" href="equipment.html">장비</a>
-        <div class="dropdown">
-          <a href="equipment-press.html">프레스</a>
-          <a href="equipment-laser.html">레이저</a>
-          <a href="equipment-welding.html">용접 및 기타장비</a>
-        </div>
-      </div>
-      <div class="nav-item">
-        <a class="nav-link" href="rd.html">R&amp;D</a>
-      </div>
-      <div class="nav-item">
-        <a class="nav-link" href="sustainability.html">지속가능경영</a>
-        <div class="dropdown">
-          <a href="ethics.html">윤리경영</a>
-          <a href="esg.html">ESG경영</a>
-          <a href="safety.html">안전/보건경영</a>
-          <a href="coexistence.html">상생경영</a>
-          <a href="environment.html">환경경영</a>
-          <a href="cyber.html">사이버신문고</a>
-        </div>
-      </div>
-      <div class="nav-item">
-        <a class="nav-link" href="recruit.html">인재채용</a>
-      </div>
-      <a class="nav-link nav-cta-outline" href="visit.html">방문예약</a>
-      <a class="nav-link nav-cta" href="contact.html">문의하기</a>
-      
-          <div class="lang-switch" role="group" aria-label="Language"><span class="on" aria-current="true">KO</span><span class="sep">|</span><a href="/en/" hreflang="en" lang="en">EN</a></div>
-    </nav>
-    <a class="lang-chip-m" style="right:96px" href="/en/" hreflang="en" lang="en">EN</a>
-    <button id="hamburgerBtn" onclick="openMenu()" style="display:none;background:none;border:none;cursor:pointer;padding:10px;flex-direction:column;justify-content:center;gap:5px;margin-left:auto;">
-      <span style="display:block;width:24px;height:2px;background:white;border-radius:2px;"></span>
-      <span style="display:block;width:24px;height:2px;background:white;border-radius:2px;"></span>
-      <span style="display:block;width:24px;height:2px;background:white;border-radius:2px;"></span>
-    </button>
-  </div>
-</header>
-
-<!-- 어두운 배경 오버레이 -->
-<div id="menuOverlay" onclick="closeMenu()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.55);z-index:1000;"></div>
-
-<!-- 슬라이드 메뉴 (오른쪽에서 열림) -->
-<div id="mobileMenu" style="position:fixed;top:0;right:-310px;width:290px;bottom:0;background:#0a1628;z-index:1001;overflow-y:auto;transition:right 0.3s ease;box-shadow:-6px 0 24px rgba(0,0,0,0.4);">
-  <style>
-    .mm-head { display:flex;align-items:center;justify-content:space-between;padding:0 20px;height:70px;border-bottom:1px solid rgba(255,255,255,0.1); }
-    .mm-close { background:none;border:none;color:rgba(255,255,255,0.6);font-size:22px;cursor:pointer;line-height:1; }
-    .mm-close:hover { color:white; }
-    .mm-cat { padding:18px 20px 6px;font-size:10px;letter-spacing:3px;color:#e8601c;text-transform:uppercase;font-weight:700; }
-    .mm-item { display:block;padding:12px 20px 12px 32px;color:rgba(255,255,255,0.65);text-decoration:none;font-size:14px;border-bottom:1px solid rgba(255,255,255,0.05); }
-    .mm-item:hover { color:white;background:rgba(255,255,255,0.04); }
-    .mm-main { display:block;padding:14px 20px;color:rgba(255,255,255,0.9);text-decoration:none;font-size:15px;font-weight:600;border-bottom:1px solid rgba(255,255,255,0.1); }
-    .mm-main:hover { color:#e8601c; }
-    .mm-btn { display:block;margin:24px 20px 32px;padding:14px;background:#e8601c;color:white;text-align:center;border-radius:6px;text-decoration:none;font-size:15px;font-weight:600; }
-    .mm-btn:hover { background:#c9541a; }
-  </style>
-
-  <div class="mm-head">
-    <span style="font-family:'Bebas Neue';color:white;font-size:20px;letter-spacing:3px;">HYUN SUNG</span>
-    <button class="mm-close" onclick="closeMenu()">✕</button>
-  </div>
-
-  <div class="mm-cat">회사소개</div>
-  <a href="company.html" class="mm-item">인사말</a>
-  <a href="company-cert.html" class="mm-item">주요인증서현황</a>
-  <a href="company-sites.html" class="mm-item">사업장현황</a>
-  <a href="company-history.html" class="mm-item">연혁</a>
-  <a href="company-org.html" class="mm-item">조직구성</a>
-  <a href="company-location.html" class="mm-item">찾아오시는길</a>
-
-  <div class="mm-cat">제품</div>
-  <a href="product-rail.html" class="mm-item">철도차량 부품</a>
-  <a href="product-defense.html" class="mm-item">방산 부품</a>
-  <a href="product-plant.html" class="mm-item">산업플랜트</a>
-  <a href="product-etc.html" class="mm-item">기타</a>
-
-  <div class="mm-cat">장비</div>
-  <a href="equipment-press.html" class="mm-item">프레스</a>
-  <a href="equipment-laser.html" class="mm-item">레이저</a>
-  <a href="equipment-welding.html" class="mm-item">용접 및 기타장비</a>
-
-  <a href="rd.html" class="mm-main">R&amp;D</a>
-
-  <div class="mm-cat">지속가능경영</div>
-  <a href="ethics.html" class="mm-item">윤리경영</a>
-  <a href="esg.html" class="mm-item">ESG경영</a>
-  <a href="safety.html" class="mm-item">안전/보건경영</a>
-  <a href="coexistence.html" class="mm-item">상생경영</a>
-  <a href="environment.html" class="mm-item">환경경영</a>
-  <a href="cyber.html" class="mm-item">사이버신문고</a>
-
-  <a href="recruit.html" class="mm-main">인재채용</a>
-  <a href="contact.html" class="mm-btn">문의하기</a>
-  <a href="/en/" class="mm-item" hreflang="en" lang="en" style="margin-bottom:24px">English</a>
-</div>
-
-<script>
-if (window.innerWidth <= 900) document.getElementById('hamburgerBtn').style.display = 'flex';
-window.addEventListener('resize', function() {
-  if (window.innerWidth > 900) { document.getElementById('hamburgerBtn').style.display = 'none'; closeMenu(); }
-  else { document.getElementById('hamburgerBtn').style.display = 'flex'; }
-});
-function openMenu() {
-  document.getElementById('mobileMenu').style.right = '0';
-  document.getElementById('menuOverlay').style.display = 'block';
-  document.body.style.overflow = 'hidden';
-}
-function closeMenu() {
-  document.getElementById('mobileMenu').style.right = '-310px';
-  document.getElementById('menuOverlay').style.display = 'none';
-  document.body.style.overflow = '';
-}
-</script>
-
-<!-- MAIN HERO -->
-<section id="main-hero">
-  <div class="slider-bg">
-    <div class="slide active" style="background-image:url('images/slide1.jpg')"></div>
-    <div class="slide" style="background-image:url('images/slide2.jpg')"></div>
-    <div class="slide" style="background-image:url('images/slide3.jpg')"></div>
-  </div>
-  <div class="hero-overlay"></div>
-  <div class="hero-content">
-    <div class="hero-tag">
-      <span class="dot-accent"></span>
-      전문적인 산업기계 생산
-    </div>
-    <h1 class="hero-title">
-      <span class="hs">HYUN</span><br>SUNG
-    </h1>
-    <p class="hero-sub">
-      철도차량, 방산, 제철설비, 선박부품 및 산업기계를<br>
-      전문적으로 생산하며 "고객감동"을 실현할 것을 약속드립니다.
-    </p>
-    <div class="hero-btns">
-      <a href="product.html" class="btn-primary">제품 보기</a>
-      <a href="contact.html" class="btn-outline">상담 문의</a>
-    </div>
-    <div class="slider-dots">
-      <span class="sdot active" onclick="goSlide(0)"></span>
-      <span class="sdot" onclick="goSlide(1)"></span>
-      <span class="sdot" onclick="goSlide(2)"></span>
-      <span class="pause-btn" onclick="togglePause()" id="pauseBtn">❚❚</span>
-    </div>
-  </div>
-  <div class="hero-stats">
-    <div class="stat-item">
-      <div class="stat-num">30<span>+</span></div>
-      <div class="stat-label">YEARS OF HISTORY</div>
-    </div>
-    <div class="stat-divider"></div>
-    <div class="stat-item">
-      <div class="stat-num">3<span>+</span></div>
-      <div class="stat-label">BUSINESS SECTORS</div>
-    </div>
-    <div class="stat-divider"></div>
-    <div class="stat-item">
-      <div class="stat-num">ISO</div>
-      <div class="stat-label">QUALITY CERTIFIED</div>
-    </div>
-    <div class="stat-divider"></div>
-    <div class="stat-item">
-      <div class="stat-num">GIMHAE</div>
-      <div class="stat-label">GYEONGNAM, KOREA</div>
-    </div>
-  </div>
-</section>
 
 <script>
 var current = 0, total = 3, paused = false, timer;
@@ -735,11 +587,9 @@ startTimer();
       <div style="font-size:11px;letter-spacing:4px;color:var(--accent);text-transform:uppercase;margin-bottom:8px;">Our Business</div>
       <h2 style="font-family:'Bebas Neue';font-size:48px;color:var(--navy);letter-spacing:1px;">주요 사업 분야</h2>
     </div>
-    <div class="card-grid home-biz">
+    <div class="card-grid">
       <a href="product-rail.html" class="card">
-        <div class="card-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/GTX-A노선 전동차 120량 TM DUCT, 기장, 대차, 의장 등.png" alt="철도차량 부품" style="width:100%;height:100%;object-fit:cover;">
-        </div>
+        <div class="card-thumb" style="background:linear-gradient(135deg,#1c2e4a,#2a4060)">🚃</div>
         <div class="card-body">
           <span class="card-tag">Product</span>
           <h3>철도차량 부품</h3>
@@ -747,9 +597,7 @@ startTimer();
         </div>
       </a>
       <a href="product-defense.html" class="card">
-        <div class="card-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/차륜형 지휘소 차량 외부상자 6종, 내부상자 4종.png" alt="방산 부품" style="width:100%;height:100%;object-fit:cover;">
-        </div>
+        <div class="card-thumb" style="background:linear-gradient(135deg,#1a2a1a,#2a4030)">🛡️</div>
         <div class="card-body">
           <span class="card-tag">Product</span>
           <h3>방산 부품</h3>
@@ -757,9 +605,7 @@ startTimer();
         </div>
       </a>
       <a href="product-plant.html" class="card">
-        <div class="card-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/BAOSHAN lron, STEEL CO LTD ROBO CAR.png" alt="산업플랜트" style="width:100%;height:100%;object-fit:cover;">
-        </div>
+        <div class="card-thumb" style="background:linear-gradient(135deg,#2a1a0a,#4a300a)">🏗️</div>
         <div class="card-body">
           <span class="card-tag">Product</span>
           <h3>산업플랜트</h3>
@@ -770,112 +616,19 @@ startTimer();
   </div>
 </section>
 
-<!-- 파노라마 슬라이더 영역 -->
-<style>
-  /* 1. 애니메이션 정의: 반드시 이 코드가 있어야 움직입니다 */
-  @keyframes slideLeft {
-    0% { transform: translateX(0); }
-    100% { transform: translateX(-50%); } /* 전체 너비의 절반만큼 이동 후 다시 0%로 초기화 */
-  }
-
-  /* 슬라이더 컨테이너 설정 */
-  .panorama-track {
-    display: flex; 
-    gap: 16px; 
-    width: max-content; 
-    animation: slideLeft 50s linear infinite; /* 50초 동안 무한 반복 */
-  }
-
-  /* 마우스를 올리면 멈추게 하고 싶을 때 사용 (선택 사항) */
-  .panorama-track:hover {
-    animation-play-state: paused;
-  }
-</style>
-
-<section style="padding:60px 0;background:white;overflow:hidden;">
-  <div style="max-width:1400px;margin:0 auto;padding:0 40px;margin-bottom:32px;text-align:center;">
-    <div style="font-size:11px;letter-spacing:4px;color:#e8601c;text-transform:uppercase;margin-bottom:8px;">Our Story</div>
-    <h2 style="font-family:'Bebas Neue';font-size:48px;color:#0a1628;letter-spacing:1px;">현성기업 이야기</h2>
-  </div>
-
-  <div style="overflow:hidden;width:100%;">
-    <div class="panorama-track">
-      
-      <!-- 1번 세트 시작 -->
-      <div style="display:flex; gap:16px;">
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/22년 송년의 밤.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/23년 노동자의 날 상패수여.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/24년도 종무식.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/25년 노동자의 날 회식.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/26년 노동자의 날 회식.png" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/34주년 기념행사.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/김해시 자랑스런 CEO상 수상.png" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/김해시장 간담회.png" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/창립 34주년 기념.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/창립 34주년 상패수여.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/창립 35주년 상패수여.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/창립 36주년 상패수여.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/창립 36주년.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/창립 37주년 상패수여 1.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/창립 37주년 상패수여.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/창립 37주년.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/칠산 서부동 불우이웃돕기 생필품 기탁.png" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/23년 스킬강화 세미나.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/36주년 시무식.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/EN 15085-2 인증.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/체력단련 (1).jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/체력단련 (2).jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/체력단련 (3).jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/체력단련 (4).jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/26년 창립기념일 상패수여.png" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/26년 창립기념일 상패수여 1.png" style="width:100%;height:100%;object-fit:cover;"></div>
-      </div>
-
-      <!-- 2번 세트 (복제본) -->
-      <div style="display:flex; gap:16px;">
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/22년 송년의 밤.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/23년 노동자의 날 상패수여.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/24년도 종무식.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/25년 노동자의 날 회식.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/26년 노동자의 날 회식.png" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/34주년 기념행사.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/김해시 자랑스런 CEO상 수상.png" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/김해시장 간담회.png" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/창립 34주년 기념.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/창립 34주년 상패수여.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/창립 35주년 상패수여.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/창립 36주년 상패수여.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/창립 36주년.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/창립 37주년 상패수여 1.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/창립 37주년 상패수여.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/창립 37주년.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/칠산 서부동 불우이웃돕기 생필품 기탁.png" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/23년 스킬강화 세미나.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/36주년 시무식.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/EN 15085-2 인증.jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/체력단련 (1).jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/체력단련 (2).jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/체력단련 (3).jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/체력단련 (4).jpg" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/26년 창립기념일 상패수여.png" style="width:100%;height:100%;object-fit:cover;"></div>
-        <div style="flex-shrink:0;width:280px;height:200px;border-radius:10px;overflow:hidden;"><img src="images/26년 창립기념일 상패수여 1.png" style="width:100%;height:100%;object-fit:cover;"></div>
-      </div>
-
-    </div>
-  </div>
-</section>
 <!-- FOOTER -->
 <footer>
   <div class="footer-inner">
     <div class="footer-grid">
       <div class="footer-info">
         <a class="logo" href="index.html" style="margin-bottom:16px;display:flex">
+          
           <div class="logo-text" style="margin-left:12px">
             <span class="en">HYUN SUNG</span>
-            <span class="kr">현성기업(주)</span>
+            <span class="kr">현성기업</span>
           </div>
         </a>
-        <p style="margin-top:16px">대표: 최석림 | 사업자번호: 606-81-14505<br>경상남도 김해시 진례면 고모로180번길 47-36<br>TEL: 055-345-0082 | FAX: 055-345-0084<br>E-mail: hs@hskiup.co.kr</p>
+        <p style="margin-top:16px">대표: 최석림 | 사업자번호: 606-81-14505<br>경상남도 김해시 진례면 고모로180번길 47-36<br>TEL: 055-345-0082 | FAX: 055-345-0084<br>E-mail: hskiup@naver.com</p>
       </div>
       <div class="footer-col">
         <h5>회사소개</h5>
@@ -902,7 +655,7 @@ startTimer();
       </div>
     </div>
     <div class="footer-bottom">
-      <span>Copyright © HYUN SUNG Co., Ltd. All Rights Reserved.</span>
+      <span>Copyright © Hyun Sung Co., Ltd. All Rights Reserved.</span>
       <a href="/admin" target="_blank">ADMIN</a>
     </div>
   </div>
@@ -916,22 +669,5 @@ if (window.netlifyIdentity) {
   });
 }
 </script>
-
-<script>
-  document.addEventListener("DOMContentLoaded", function() {
-    // CSS로 만든 가짜 버튼 기능 활성화
-    const heroBtns = document.querySelector('.hero-btns');
-    if (heroBtns) {
-      heroBtns.addEventListener('click', function(e) {
-        // 정확히 가짜 버튼(::after 구역)이 위치한 곳을 눌렀을 때만 작동
-        if (e.target === heroBtns && e.offsetX > heroBtns.clientWidth * 0.6) {
-          window.location.href = "https://hyunsung-website.pages.dev/visit";
-        }
-      });
-    }
-  });
-</script>
-
-  
 </body>
 </html>

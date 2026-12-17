@@ -92,51 +92,45 @@
 }
 .transport-icon { flex-shrink: 0; }
 </style>
-<link rel="alternate" hreflang="ko" href="https://www.hskiup.co.kr/company-location.html">
-<link rel="alternate" hreflang="en" href="https://www.hskiup.co.kr/en/company-location.html">
-<link rel="alternate" hreflang="x-default" href="https://www.hskiup.co.kr/company-location.html">
-<link rel="stylesheet" href="lang.css?v=20">
+<link rel="stylesheet" href="header.css">
 </head>
 <body>
 <header>
+  <div class="util">
+    <a href="company-location.html">찾아오시는길</a>
+    <a href="cyber.html">사이버신문고</a>
+    <span class="lang"><a class="on" href="#">KO</a><span>|</span><a href="#">EN</a></span>
+  </div>
   <div class="header-inner">
     <a class="logo" href="index.html">
-      <img src="images/logo-mark.png" alt="현성기업 로고" style="width:44px;height:44px;object-fit:contain;background:white;border-radius:6px;padding:2px;flex-shrink:0;">
-      <div class="logo-text"><span class="en">HYUN SUNG</span><span class="kr">현성기업</span></div>
+      <img src="images/logo-mark.png" alt="현성기업 로고">
+      <div class="logo-text"><span class="en">HYUN SUNG</span><span class="kr">현성기업(주)</span></div>
     </a>
     <nav>
       <div class="nav-item"><a class="nav-link active" href="company.html">회사소개</a>
-        <div class="dropdown">
-          <a href="company.html">인사말</a><a href="company-cert.html">주요인증서현황</a>
-          <a href="company-sites.html">사업장현황</a><a href="company-history.html">연혁</a>
-          <a href="company-org.html">조직구성</a><a href="company-location.html">찾아오시는길</a>
-        </div>
-      </div>
+        <div class="dropdown"><span class="dd-title">회사소개</span>
+          <a href="company.html">인사말</a><a href="company-cert.html">주요인증서현황</a><a href="company-sites.html">사업장현황</a><a href="company-history.html">연혁</a><a href="company-org.html">조직구성</a><a href="company-location.html">찾아오시는길</a>
+        </div></div>
       <div class="nav-item"><a class="nav-link" href="product.html">제품</a>
-        <div class="dropdown">
-          <a href="product-rail.html">철도차량 부품</a><a href="product-defense.html">방산 부품</a>
-          <a href="product-plant.html">산업플랜트</a>
-        </div>
-      </div>
+        <div class="dropdown"><span class="dd-title">제품</span>
+          <a href="product-rail.html">철도차량 부품</a><a href="product-defense.html">방산 부품</a><a href="product-plant.html">산업플랜트</a>
+        </div></div>
       <div class="nav-item"><a class="nav-link" href="equipment.html">장비</a>
-        <div class="dropdown">
-          <a href="equipment-press.html">프레스</a><a href="equipment-laser.html">레이저</a>
-          <a href="equipment-welding.html">용접 및 기타장비</a>
-        </div>
-      </div>
-      <div class="nav-item"><a class="nav-link" href="rd.html">R&amp;D</a></div>
-      <div class="nav-item"><a class="nav-link" href="sustainability.html">지속가능경영</a>
-        <div class="dropdown">
-          <a href="ethics.html">윤리경영</a><a href="esg.html">ESG경영</a>
-          <a href="safety.html">안전/보건경영</a><a href="coexistence.html">상생경영</a>
-          <a href="environment.html">환경경영</a><a href="cyber.html">사이버신문고</a>
-        </div>
-      </div>
+        <div class="dropdown"><span class="dd-title">장비</span>
+          <a href="equipment-press.html">프레스</a><a href="equipment-laser.html">레이저</a><a href="equipment-welding.html">용접 및 기타장비</a>
+        </div></div>
+            <div class="nav-item"><a class="nav-link" href="rd.html">R&amp;D</a></div>
+            <div class="nav-item"><a class="nav-link" href="ethics.html">지속가능경영</a>
+        <div class="dropdown"><span class="dd-title">지속가능경영</span>
+          <a href="ethics.html">윤리경영</a><a href="esg.html">ESG경영</a><a href="safety.html">안전/보건경영</a><a href="coexistence.html">상생경영</a><a href="environment.html">환경경영</a><a href="cyber.html">사이버신문고</a>
+        </div></div>
       <div class="nav-item"><a class="nav-link" href="recruit.html">인재채용</a></div>
-      <a class="nav-link nav-cta" href="contact.html">문의하기</a>
-          <div class="lang-switch" role="group" aria-label="Language"><span class="on" aria-current="true">KO</span><span class="sep">|</span><a href="/en/company-location.html" hreflang="en" lang="en">EN</a></div>
     </nav>
-    <a class="lang-chip-m" href="/en/company-location.html" hreflang="en" lang="en">EN</a>
+    <div class="quick">
+      <a href="contact.html"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>방문예약</a>
+      <a href="contact.html"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>문의하기</a>
+    </div>
+    <button class="menu-btn" aria-label="메뉴" onclick="this.closest('header').classList.toggle('open')"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
   </div>
 </header>
 
@@ -171,7 +165,7 @@
       <!-- 구글맵 - 진례공장 -->
       <iframe
         class="factory-map"
-        src="https://maps.google.com/maps?q=%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EA%B9%80%ED%95%B4%EC%8B%9C%20%EC%A7%84%EB%A1%80%EB%A9%B4%20%EA%B3%A0%EB%AA%A8%EB%A1%9C180%EB%B2%88%EA%B8%B8%2047-36&hl=ko&z=16&output=embed"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3262.5!2d128.7180!3d35.2480!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x356f3c0000000000%3A0x0!2z6rSR7ISc7Jq47JuQ!5e0!3m2!1sko!2skr!4v1699999999999!5m2!1sko!2skr&q=경상남도+김해시+진례면+고모로180번길+47-36"
         allowfullscreen=""
         loading="lazy"
         referrerpolicy="no-referrer-when-downgrade">
@@ -191,7 +185,7 @@
         </div>
         <div class="info-row">
           <span class="info-label">✉️ 이메일</span>
-          <span class="info-value">hs@hskiup.co.kr</span>
+          <span class="info-value">idoun98@hskiup.co.kr</span>
         </div>
         <div class="transport-section">
           <h4>🚗 오시는 방법</h4>
@@ -216,7 +210,7 @@
       <!-- 구글맵 - 함안공장 -->
       <iframe
         class="factory-map"
-        src="https://maps.google.com/maps?q=%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%ED%95%A8%EC%95%88%EA%B5%B0%20%EB%B2%95%EC%88%98%EB%A9%B4%20%EB%B2%95%EC%88%98%EB%A1%9C%20358-16&hl=ko&z=16&output=embed"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3270!2d128.4050!3d35.2720!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z7ZWc7JuQ6rSR7ISc!5e0!3m2!1sko!2skr!4v1699999999999!5m2!1sko!2skr&q=경상남도+함안군+법수면+법수로+358-16"
         allowfullscreen=""
         loading="lazy"
         referrerpolicy="no-referrer-when-downgrade">
@@ -236,7 +230,7 @@
         </div>
         <div class="info-row">
           <span class="info-label">✉️ 이메일</span>
-          <span class="info-value">hs@hskiup.co.kr</span>
+          <span class="info-value">idoun98@hskiup.co.kr</span>
         </div>
         <div class="transport-section">
           <h4>🚗 오시는 방법</h4>
@@ -279,10 +273,9 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>Copyright © HYUN SUNG Co., Ltd. All Rights Reserved.</span>
+      <span>Copyright © Hyun Sung Co., Ltd. All Rights Reserved.</span>
     </div>
   </div>
 </footer>
-<script src="/mobile.js?v=20" defer></script>
 </body>
 </html>
