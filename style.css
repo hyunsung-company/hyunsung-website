@@ -1,4 +1,3 @@
-
 :root {
   --navy: #0a1628;
   --steel: #1c2e4a;
@@ -19,30 +18,106 @@ header {
   background: rgba(10,22,40,0.97);
   backdrop-filter: blur(8px);
   border-bottom: 1px solid rgba(255,255,255,0.06);
-  height: 94px;
+  height: 70px;
 }
 .header-inner {
   max-width: 1400px; margin: 0 auto; padding: 0 40px;
   height: 100%; display: flex; align-items: center; justify-content: space-between;
 }
-.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
-/* logo-mark removed */
-.logo-text .en { font-family: 'Bebas Neue'; color: white; font-size: 18px; letter-spacing: 2px; display: block; }
-.logo-text .kr { color: var(--gray); font-size: 10px; letter-spacing: 3px; font-weight: 300; }
 
-/* MEGA MENU */
-nav { display: flex; gap: 4px; align-items: center; height: 100%; }
+.logo { display: flex; align-items: center; gap: 12px; text-decoration: none; margin-left: 30px; }
+
+/* 로고 텍스트 - HYUN SUNG 과 현성기업(주) 길이 맞춤 */
+.logo-text { display: flex; flex-direction: column; }
+.logo-text .en {
+  font-family: 'Bebas Neue';
+  color: white;
+  font-size: 22px;
+  letter-spacing: 4px;
+  display: block;
+  line-height: 1.1;
+}
+.logo-text .kr {
+  font-family: 'Noto Sans KR';
+  color: white;
+  font-size: 12px;
+  letter-spacing: 2.5px;
+  font-weight: 500;
+  display: block;
+  line-height: 1.2;
+}
+
+/* MEGA MENU - 오른쪽으로 이동 */
+nav { display: flex; gap: 0; align-items: center; height: 100%; margin-left: auto; padding-right: 0; }
+
+/* 햄버거 버튼 (모바일용) */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 8px;
+  margin-left: auto;
+}
+.hamburger span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: white;
+  border-radius: 2px;
+  transition: all 0.3s;
+}
+
+/* 모바일 메뉴 오버레이 */
+.mobile-menu {
+  display: none !important;
+  position: fixed;
+  top: 70px; left: 0; right: 0; bottom: 0;
+  background: rgba(10,22,40,0.98);
+  z-index: 999;
+  overflow-y: auto;
+  padding: 20px 0;
+}
+.mobile-menu.open { display: block !important; }
+.mobile-menu a {
+  display: block;
+  padding: 14px 32px;
+  color: rgba(255,255,255,0.8);
+  text-decoration: none;
+  font-size: 16px;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  transition: color 0.2s;
+}
+.mobile-menu a:hover { color: var(--accent); }
+.mobile-menu .mobile-section {
+  padding: 12px 32px 4px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: var(--accent);
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.mobile-menu .mobile-cta {
+  margin: 20px 32px;
+  background: var(--accent);
+  color: white !important;
+  text-align: center;
+  border-radius: 4px;
+  padding: 14px !important;
+  border-bottom: none !important;
+}
 .nav-item { position: relative; height: 100%; display: flex; align-items: center; }
 .nav-link {
   color: rgba(255,255,255,0.75); text-decoration: none;
-  font-size: 13px; font-weight: 500; letter-spacing: 0.5px;
-  padding: 0 18px; height: 100%; display: flex; align-items: center;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 17px; letter-spacing: 1px;
+  padding: 0 16px; height: 100%; display: flex; align-items: center;
   transition: color 0.2s; white-space: nowrap;
   border-bottom: 2px solid transparent;
 }
 .nav-link:hover, .nav-link.active { color: white; border-bottom-color: var(--accent); }
 .dropdown {
-  position: absolute; top: 94px; left: 0;
+  position: absolute; top: 70px; left: 0;
   background: white; border-top: 2px solid var(--accent);
   box-shadow: 0 8px 24px rgba(0,0,0,0.12);
   min-width: 160px; z-index: 999;
@@ -60,14 +135,16 @@ nav { display: flex; gap: 4px; align-items: center; height: 100%; }
 .dropdown a:hover { background: var(--light); color: var(--accent); }
 .nav-cta {
   background: var(--accent); color: white !important;
-  padding: 9px 20px; border-radius: 4px; margin-left: 12px;
-  font-size: 12px; letter-spacing: 1px; border-bottom: none !important;
+  padding: 9px 20px; border-radius: 4px; margin-left: 8px;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 17px; letter-spacing: 1px;
+  border-bottom: none !important;
 }
 .nav-cta:hover { background: #c9541a !important; }
 
 /* PAGE HERO */
 .page-hero {
-  margin-top: 94px;
+  margin-top: 70px;
   background: linear-gradient(135deg, var(--navy) 0%, #0e2040 100%);
   padding: 60px 40px;
   position: relative; overflow: hidden;
@@ -87,7 +164,7 @@ nav { display: flex; gap: 4px; align-items: center; height: 100%; }
 /* SUB NAV */
 .sub-nav {
   background: white; border-bottom: 1px solid var(--border);
-  position: sticky; top: 94px; z-index: 100;
+  position: sticky; top: 70px; z-index: 100;
 }
 .sub-nav-inner {
   max-width: 1400px; margin: 0 auto; padding: 0 40px;
@@ -132,7 +209,7 @@ footer { background: #060f1c; padding: 60px 40px 40px; color: rgba(255,255,255,0
 #main-hero {
   position: relative; height: 100vh; background: var(--navy);
   overflow: hidden; display: flex; align-items: center; padding: 0 40px;
-  margin-top: 94px;
+  margin-top: 70px;
 }
 .hero-bg {
   position: absolute; inset: 0;
@@ -255,22 +332,81 @@ footer { background: #060f1c; padding: 60px 40px 40px; color: rgba(255,255,255,0
 .map-placeholder { text-align: center; color: rgba(255,255,255,0.4); }
 .map-placeholder p { font-size: 14px; margin-top: 8px; }
 
-/* MOBILE */
-@media (max-width: 900px) {
-  nav { display: none; }
-  .card-grid, .info-box-grid, .talent-grid, .edu-grid { grid-template-columns: 1fr; }
-  .footer-grid { grid-template-columns: 1fr 1fr; }
-  .hero-stats { display: none; }
-  .content-wrap { padding: 40px 20px; }
+/* 헤더 로고 이미지 */
+.header-logo-img {
+  width: 40px; height: 40px; object-fit: contain;
+  border-radius: 4px; background: black; padding: 2px; flex-shrink: 0;
 }
 
-/* 헤더 로고 이미지 (HS 마크 대체) */
-.header-logo-img {
-  width: 40px;
-  height: 40px;
-  object-fit: contain;
-  border-radius: 4px;
-  background: white;
-  padding: 2px;
-  flex-shrink: 0;
+/* 모든 페이지 nav 폰트 강제 적용 */
+nav .nav-link,
+header nav a.nav-link {
+  font-family: 'Bebas Neue', sans-serif !important;
+  font-size: 17px !important;
+  letter-spacing: 1px !important;
+  font-weight: 400 !important;
+}
+nav .nav-cta,
+header nav a.nav-cta {
+  font-family: 'Bebas Neue', sans-serif !important;
+  font-size: 17px !important;
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+  nav { display: none !important; }
+  .hamburger { display: flex !important; }
+  .card-grid, .info-box-grid, .talent-grid, .edu-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .content-wrap { padding: 40px 20px; }
+
+  /* 모바일 헤더 가운데 정렬 + 햄버거 오른쪽 */
+  .header-inner { justify-content: center !important; padding: 0 20px; position: relative; }
+  .hamburger { position: absolute !important; right: 20px; }
+
+  /* 로고 모바일에서 margin 제거 */
+  .logo { margin-left: 0 !important; }
+  .logo-text .en { font-size: 18px; letter-spacing: 3px; }
+  .logo-text .kr { font-size: 10px; letter-spacing: 1.5px; }
+
+  /* 통계바 2x2 그리드 */
+  .hero-stats {
+    position: static !important;
+    display: grid !important;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    width: 100%;
+  }
+  .stat-item { padding: 12px 16px; }
+  .stat-num { font-size: 28px; }
+  .stat-label { font-size: 9px; }
+
+  /* 장비카드 세로 */
+  .equipment-item { flex-direction: column !important; }
+  .equipment-item img { width: 100% !important; height: 200px !important; }
+
+  /* 사업장/RD 사진 카드 세로 */
+  div[style*="display:flex;gap:32px;align-items:flex-start"] {
+    flex-direction: column !important;
+  }
+  div[style*="display:flex;gap:32px;align-items:flex-start"] img {
+    width: 100% !important;
+    height: 220px !important;
+  }
+
+  /* 납품현황 사진 1열 */
+  div[style*="grid-template-columns:repeat(3,1fr)"] {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* 상담문의 2단 → 1단 */
+  div[style*="grid-template-columns:1fr 1.5fr"],
+  div[style*="grid-template-columns:1.5fr 1fr"] {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* 사이버신문고 2단 → 1단 */
+  div[style*="grid-template-columns:1fr 1fr"] {
+    grid-template-columns: 1fr !important;
+  }
 }

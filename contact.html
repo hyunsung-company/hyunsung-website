@@ -6,45 +6,51 @@
 <title>문의하기 | 현성기업</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Bebas+Neue&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="header.css">
+<link rel="alternate" hreflang="ko" href="https://www.hskiup.co.kr/contact.html">
+<link rel="alternate" hreflang="en" href="https://www.hskiup.co.kr/en/contact.html">
+<link rel="alternate" hreflang="x-default" href="https://www.hskiup.co.kr/contact.html">
+<link rel="stylesheet" href="lang.css?v=20">
 </head>
 <body>
 <header>
-  <div class="util">
-    <a href="company-location.html">찾아오시는길</a>
-    <a href="cyber.html">사이버신문고</a>
-    <span class="lang"><a class="on" href="#">KO</a><span>|</span><a href="#">EN</a></span>
-  </div>
   <div class="header-inner">
     <a class="logo" href="index.html">
-      <img src="images/logo-mark.png" alt="현성기업 로고">
-      <div class="logo-text"><span class="en">HYUN SUNG</span><span class="kr">현성기업(주)</span></div>
+      <img src="images/logo-mark.png" alt="현성기업 로고" style="width:44px;height:44px;object-fit:contain;background:white;border-radius:6px;padding:2px;flex-shrink:0;">
+      <div class="logo-text"><span class="en">HYUN SUNG</span><span class="kr">현성기업</span></div>
     </a>
     <nav>
       <div class="nav-item"><a class="nav-link" href="company.html">회사소개</a>
-        <div class="dropdown"><span class="dd-title">회사소개</span>
-          <a href="company.html">인사말</a><a href="company-cert.html">주요인증서현황</a><a href="company-sites.html">사업장현황</a><a href="company-history.html">연혁</a><a href="company-org.html">조직구성</a><a href="company-location.html">찾아오시는길</a>
-        </div></div>
+        <div class="dropdown">
+          <a href="company.html">인사말</a><a href="company-cert.html">주요인증서현황</a>
+          <a href="company-sites.html">사업장현황</a><a href="company-history.html">연혁</a>
+          <a href="company-org.html">조직구성</a><a href="company-location.html">찾아오시는길</a>
+        </div>
+      </div>
       <div class="nav-item"><a class="nav-link" href="product.html">제품</a>
-        <div class="dropdown"><span class="dd-title">제품</span>
-          <a href="product-rail.html">철도차량 부품</a><a href="product-defense.html">방산 부품</a><a href="product-plant.html">산업플랜트</a>
-        </div></div>
+        <div class="dropdown">
+          <a href="product-rail.html">철도차량 부품</a><a href="product-defense.html">방산 부품</a>
+          <a href="product-plant.html">산업플랜트</a>
+        </div>
+      </div>
       <div class="nav-item"><a class="nav-link" href="equipment.html">장비</a>
-        <div class="dropdown"><span class="dd-title">장비</span>
-          <a href="equipment-press.html">프레스</a><a href="equipment-laser.html">레이저</a><a href="equipment-welding.html">용접 및 기타장비</a>
-        </div></div>
-            <div class="nav-item"><a class="nav-link" href="rd.html">R&amp;D</a></div>
-            <div class="nav-item"><a class="nav-link" href="ethics.html">지속가능경영</a>
-        <div class="dropdown"><span class="dd-title">지속가능경영</span>
-          <a href="ethics.html">윤리경영</a><a href="esg.html">ESG경영</a><a href="safety.html">안전/보건경영</a><a href="coexistence.html">상생경영</a><a href="environment.html">환경경영</a><a href="cyber.html">사이버신문고</a>
-        </div></div>
+        <div class="dropdown">
+          <a href="equipment-press.html">프레스</a><a href="equipment-laser.html">레이저</a>
+          <a href="equipment-welding.html">용접 및 기타장비</a>
+        </div>
+      </div>
+      <div class="nav-item"><a class="nav-link" href="rd.html">R&amp;D</a></div>
+      <div class="nav-item"><a class="nav-link" href="sustainability.html">지속가능경영</a>
+        <div class="dropdown">
+          <a href="ethics.html">윤리경영</a><a href="esg.html">ESG경영</a>
+          <a href="safety.html">안전/보건경영</a><a href="coexistence.html">상생경영</a>
+          <a href="environment.html">환경경영</a><a href="cyber.html">사이버신문고</a>
+        </div>
+      </div>
       <div class="nav-item"><a class="nav-link" href="recruit.html">인재채용</a></div>
+      <a class="nav-link nav-cta" href="contact.html">문의하기</a>
+          <div class="lang-switch" role="group" aria-label="Language"><span class="on" aria-current="true">KO</span><span class="sep">|</span><a href="/en/contact.html" hreflang="en" lang="en">EN</a></div>
     </nav>
-    <div class="quick">
-      <a href="contact.html"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>방문예약</a>
-      <a href="contact.html"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>문의하기</a>
-    </div>
-    <button class="menu-btn" aria-label="메뉴" onclick="this.closest('header').classList.toggle('open')"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <a class="lang-chip-m" href="/en/contact.html" hreflang="en" lang="en">EN</a>
   </div>
 </header>
 
@@ -61,10 +67,11 @@
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:40px">
 
     <div>
-      <!-- Netlify Form -->
-      <form name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" id="contactForm">
-        <input type="hidden" name="form-name" value="contact">
-        <p style="display:none"><input name="bot-field"></p>
+      <!-- Web3Forms -->
+      <form id="contactForm">
+        <input type="hidden" name="access_key" value="941bcd52-bf5b-4c02-a985-06c8155b049f">
+        <input type="hidden" name="subject" value="[현성기업] 문의하기 새 문의 접수">
+        <input type="checkbox" name="botcheck" style="display:none">
         <div class="form-group">
           <label>회사명 / 성명 *</label>
           <input type="text" name="성명" placeholder="회사명 또는 성함" required>
@@ -131,7 +138,7 @@
           <img src="images/logo-mark.png" alt="현성기업" style="width:36px;height:36px;object-fit:contain;background:white;border-radius:4px;padding:2px;margin-right:10px">
           <div class="logo-text"><span class="en">HYUN SUNG</span><span class="kr">현성기업</span></div>
         </a>
-        <p style="margin-top:16px">대표: 최석림 | 사업자번호: 606-81-14505<br>경상남도 김해시 진례면 고모로180번길 47-36<br>TEL: 055-345-0082 | FAX: 055-345-0084</p>
+        <p style="margin-top:16px">대표: 최석림 | 사업자번호: 606-81-14505<br>경상남도 김해시 진례면 고모로180번길 47-36<br>TEL: 055-345-0082 | FAX: 055-345-0084<br>E-mail: hs@hskiup.co.kr</p>
       </div>
       <div class="footer-col"><h5>회사소개</h5>
         <a href="company.html">인사말</a><a href="company-cert.html">주요인증서현황</a>
@@ -147,7 +154,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span>Copyright © Hyun Sung Co., Ltd. All Rights Reserved.</span>
+      <span>Copyright © HYUN SUNG Co., Ltd. All Rights Reserved.</span>
     </div>
   </div>
 </footer>
@@ -157,15 +164,24 @@ document.getElementById('contactForm').addEventListener('submit', function(e) {
   e.preventDefault();
   var form = this;
   var data = new FormData(form);
-  fetch('/', { method: 'POST', body: data })
-    .then(function() {
-      form.style.display = 'none';
-      document.getElementById('successMsg').style.display = 'block';
+  fetch('https://api.web3forms.com/submit', {
+    method: 'POST',
+    body: data
+  })
+    .then(function(res) { return res.json(); })
+    .then(function(json) {
+      if (json.success) {
+        form.style.display = 'none';
+        document.getElementById('successMsg').style.display = 'block';
+      } else {
+        alert('전송 오류가 발생했습니다.\n직접 연락 부탁드립니다: 055-345-0082');
+      }
     })
     .catch(function() {
       alert('전송 오류가 발생했습니다.\n직접 연락 부탁드립니다: 055-345-0082');
     });
 });
 </script>
+<script src="/mobile.js?v=20" defer></script>
 </body>
 </html>

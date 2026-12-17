@@ -6,117 +6,404 @@
 <title>용접 및 기타장비 | 현성기업</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Bebas+Neue&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<style>
-.photo-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
-  margin-top: 32px;
-}
-.photo-item {
-  border-radius: 6px;
-  overflow: hidden;
-  border: 1px solid var(--border);
-  background: var(--light);
-}
-.photo-item img {
-  width: 100%;
-  height: 200px;
-  object-fit: cover;
-  display: block;
-}
-.photo-caption {
-  padding: 10px 12px;
-  font-size: 12px;
-  color: #6a7a90;
-  text-align: center;
-}
-.intro-text {
-  font-size: 15px;
-  color: #5a6a80;
-  line-height: 2;
-  margin-bottom: 16px;
-}
-.empty-msg {
-  text-align: center;
-  padding: 60px;
-  color: var(--gray);
-  font-size: 14px;
-  background: var(--light);
-  border-radius: 8px;
-  border: 2px dashed var(--border);
-  grid-column: 1/-1;
-}
-</style>
-<link rel="stylesheet" href="header.css">
+<link rel="alternate" hreflang="ko" href="https://www.hskiup.co.kr/equipment-welding.html">
+<link rel="alternate" hreflang="en" href="https://www.hskiup.co.kr/en/equipment-welding.html">
+<link rel="alternate" hreflang="x-default" href="https://www.hskiup.co.kr/equipment-welding.html">
+<link rel="stylesheet" href="lang.css?v=20">
 </head>
 <body>
 <header>
-  <div class="util">
-    <a href="company-location.html">찾아오시는길</a>
-    <a href="cyber.html">사이버신문고</a>
-    <span class="lang"><a class="on" href="#">KO</a><span>|</span><a href="#">EN</a></span>
-  </div>
   <div class="header-inner">
     <a class="logo" href="index.html">
-      <img src="images/logo-mark.png" alt="현성기업 로고">
-      <div class="logo-text"><span class="en">HYUN SUNG</span><span class="kr">현성기업(주)</span></div>
+      <img src="images/logo-mark.png" alt="현성기업 로고" style="width:44px;height:44px;object-fit:contain;background:white;border-radius:6px;padding:2px;flex-shrink:0;">
+      <div class="logo-text"><span class="en">HYUN SUNG</span><span class="kr">현성기업</span></div>
     </a>
     <nav>
-      <div class="nav-item"><a class="nav-link" href="company.html">회사소개</a>
-        <div class="dropdown"><span class="dd-title">회사소개</span>
-          <a href="company.html">인사말</a><a href="company-cert.html">주요인증서현황</a><a href="company-sites.html">사업장현황</a><a href="company-history.html">연혁</a><a href="company-org.html">조직구성</a><a href="company-location.html">찾아오시는길</a>
-        </div></div>
-      <div class="nav-item"><a class="nav-link" href="product.html">제품</a>
-        <div class="dropdown"><span class="dd-title">제품</span>
-          <a href="product-rail.html">철도차량 부품</a><a href="product-defense.html">방산 부품</a><a href="product-plant.html">산업플랜트</a>
-        </div></div>
+      <div class="nav-item"><a class="nav-link " href="company.html">회사소개</a>
+        <div class="dropdown">
+          <a href="company.html">인사말</a><a href="company-cert.html">주요인증서현황</a>
+          <a href="company-sites.html">사업장현황</a><a href="company-history.html">연혁</a>
+          <a href="company-org.html">조직구성</a><a href="company-location.html">찾아오시는길</a>
+        </div>
+      </div>
+      <div class="nav-item"><a class="nav-link " href="product.html">제품</a>
+        <div class="dropdown">
+          <a href="product-rail.html">철도차량 부품</a><a href="product-defense.html">방산 부품</a>
+          <a href="product-plant.html">산업플랜트</a>
+        </div>
+      </div>
       <div class="nav-item"><a class="nav-link active" href="equipment.html">장비</a>
-        <div class="dropdown"><span class="dd-title">장비</span>
-          <a href="equipment-press.html">프레스</a><a href="equipment-laser.html">레이저</a><a href="equipment-welding.html">용접 및 기타장비</a>
-        </div></div>
-            <div class="nav-item"><a class="nav-link" href="rd.html">R&amp;D</a></div>
-            <div class="nav-item"><a class="nav-link" href="ethics.html">지속가능경영</a>
-        <div class="dropdown"><span class="dd-title">지속가능경영</span>
-          <a href="ethics.html">윤리경영</a><a href="esg.html">ESG경영</a><a href="safety.html">안전/보건경영</a><a href="coexistence.html">상생경영</a><a href="environment.html">환경경영</a><a href="cyber.html">사이버신문고</a>
-        </div></div>
-      <div class="nav-item"><a class="nav-link" href="recruit.html">인재채용</a></div>
+        <div class="dropdown">
+          <a href="equipment-press.html">프레스</a><a href="equipment-laser.html">레이저</a>
+          <a href="equipment-welding.html">용접 및 기타장비</a>
+        </div>
+      </div>
+      <div class="nav-item"><a class="nav-link " href="rd.html">R&amp;D</a></div>
+      <div class="nav-item"><a class="nav-link " href="sustainability.html">지속가능경영</a>
+        <div class="dropdown">
+          <a href="ethics.html">윤리경영</a><a href="esg.html">ESG경영</a>
+          <a href="safety.html">안전/보건경영</a><a href="coexistence.html">상생경영</a>
+          <a href="environment.html">환경경영</a><a href="cyber.html">사이버신문고</a>
+        </div>
+      </div>
+      <div class="nav-item"><a class="nav-link " href="recruit.html">인재채용</a></div>
+      <a class="nav-link nav-cta" href="contact.html">문의하기</a>
+          <div class="lang-switch" role="group" aria-label="Language"><span class="on" aria-current="true">KO</span><span class="sep">|</span><a href="/en/equipment-welding.html" hreflang="en" lang="en">EN</a></div>
     </nav>
-    <div class="quick">
-      <a href="contact.html"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>방문예약</a>
-      <a href="contact.html"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>문의하기</a>
-    </div>
-    <button class="menu-btn" aria-label="메뉴" onclick="this.closest('header').classList.toggle('open')"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <a class="lang-chip-m" href="/en/equipment-welding.html" hreflang="en" lang="en">EN</a>
   </div>
 </header>
+
 <div class="page-hero">
   <div class="page-hero-inner">
     <div class="breadcrumb">홈 &gt; 장비 &gt; <span>용접 및 기타장비</span></div>
     <h1>용접 및 기타장비</h1>
-    <p>용접 및 제조 설비를 보유합니다.</p>
+    <p>다양한 용접 및 제조 장비를 보유합니다.</p>
   </div>
 </div>
+
 <div class="sub-nav"><div class="sub-nav-inner">
-  <a href="equipment-press.html" >프레스</a>
-  <a href="equipment-laser.html" >레이저</a>
+  <a href="equipment-press.html">프레스</a>
+  <a href="equipment-laser.html">레이저</a>
   <a href="equipment-welding.html" class="active">용접 및 기타장비</a>
 </div></div>
+
+
 <div class="content-wrap">
-  <h2 class="section-title-line">용접 및 기타장비</h2>
-  <p class="intro-text" id="intro-text">로딩 중...</p>
-  <div class="photo-grid" id="photo-grid">
-    <div class="empty-msg">로딩 중...</div>
-  </div>
+
+<h2 class="section-title-line">용접 및 기타장비</h2>
+<p style="font-size:14px;color:#5a6a80;line-height:2;margin-bottom:32px">다양한 용접 장비와 기타 제조 설비를 통해 복잡한 금속 구조물도 정밀하게 제작합니다.</p>
+
+<div class="info-box-grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr));">
+  <div class="info-box"><h4>🔥 CO2 용접</h4><p>CO2 용접기로 높은 생산성과 품질 구현.</p></div>
+  <div class="info-box"><h4>🔥 TIG 용접</h4><p>정밀 TIG 용접으로 고품질 용접부 구현.</p></div>
+  <div class="info-box"><h4>⚡ 레이저 용접</h4><p>고정밀 레이저 용접으로 품질 극대화.</p></div>
+  <div class="info-box"><h4>⚙️ 절곡/절단</h4><p>절곡기, 절단기 등 다양한 제조 설비 보유.</p></div>
+  <div class="info-box"><h4>🔧 기타장비</h4><p>DRY OVEN, TAPPING MC, SPOT WD 등 다양한 설비 보유.</p></div>
 </div>
+
+<!-- CO2 용접기 -->
+<h3 style="font-size:16px;font-weight:700;margin:48px 0 20px;padding-bottom:10px;border-bottom:2px solid #e2e8f0;">CO2 용접기</h3>
+<div class="equipment-list" style="display:flex;flex-direction:column;gap:32px;">
+
+  <div class="equipment-item" style="display:flex;gap:32px;align-items:flex-start;background:#f8fafc;border-radius:12px;padding:28px;border:1px solid #e2e8f0;">
+    <img src="images/uploads/CO2 WD MC_350A_프로니우스.png" alt="CO2 WD MC 350A 프로니우스" style="width:320px;height:220px;object-fit:cover;border-radius:8px;flex-shrink:0;">
+    <div>
+      <span style="display:inline-block;background:#fff3e0;color:#e65100;font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;margin-bottom:12px;">CO2 WELDING</span>
+      <h3 style="font-size:18px;font-weight:700;margin-bottom:8px;">CO2 WD MC 350A</h3>
+      <table class="info-table">
+        <tr><th>장비명</th><td>CO2 WD MC</td></tr>
+        <tr><th>제조사</th><td>프로니우스</td></tr>
+        <tr><th>용량</th><td>350A</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="equipment-item" style="display:flex;gap:32px;align-items:flex-start;background:#f8fafc;border-radius:12px;padding:28px;border:1px solid #e2e8f0;">
+    <img src="images/uploads/CO2 WD MC_350A_흥일용접기.png" alt="CO2 WD MC 350A 흥일용접기" style="width:320px;height:220px;object-fit:cover;border-radius:8px;flex-shrink:0;">
+    <div>
+      <span style="display:inline-block;background:#fff3e0;color:#e65100;font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;margin-bottom:12px;">CO2 WELDING</span>
+      <h3 style="font-size:18px;font-weight:700;margin-bottom:8px;">CO2 WD MC 350A</h3>
+      <table class="info-table">
+        <tr><th>장비명</th><td>CO2 WD MC</td></tr>
+        <tr><th>제조사</th><td>흥일용접기</td></tr>
+        <tr><th>용량</th><td>350A</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="equipment-item" style="display:flex;gap:32px;align-items:flex-start;background:#f8fafc;border-radius:12px;padding:28px;border:1px solid #e2e8f0;">
+    <img src="images/uploads/CO2 WD MC_500A_대창용접기.png" alt="CO2 WD MC 500A 대창용접기" style="width:320px;height:220px;object-fit:cover;border-radius:8px;flex-shrink:0;">
+    <div>
+      <span style="display:inline-block;background:#fff3e0;color:#e65100;font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;margin-bottom:12px;">CO2 WELDING</span>
+      <h3 style="font-size:18px;font-weight:700;margin-bottom:8px;">CO2 WD MC 500A</h3>
+      <table class="info-table">
+        <tr><th>장비명</th><td>CO2 WD MC</td></tr>
+        <tr><th>제조사</th><td>대창용접기</td></tr>
+        <tr><th>용량</th><td>500A</td></tr>
+      </table>
+    </div>
+  </div>
+
+</div>
+
+<!-- TIG 용접기 -->
+<h3 style="font-size:16px;font-weight:700;margin:48px 0 20px;padding-bottom:10px;border-bottom:2px solid #e2e8f0;">TIG 용접기</h3>
+<div class="equipment-list" style="display:flex;flex-direction:column;gap:32px;">
+
+  <div class="equipment-item" style="display:flex;gap:32px;align-items:flex-start;background:#f8fafc;border-radius:12px;padding:28px;border:1px solid #e2e8f0;">
+    <img src="images/uploads/TIG WD MC_300A_대한용접기.png" alt="TIG WD MC 300A 대한용접기" style="width:320px;height:220px;object-fit:cover;border-radius:8px;flex-shrink:0;">
+    <div>
+      <span style="display:inline-block;background:#e8f5e9;color:#2e7d32;font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;margin-bottom:12px;">TIG WELDING</span>
+      <h3 style="font-size:18px;font-weight:700;margin-bottom:8px;">TIG WD MC 300A</h3>
+      <table class="info-table">
+        <tr><th>장비명</th><td>TIG WD MC</td></tr>
+        <tr><th>제조사</th><td>대한용접기</td></tr>
+        <tr><th>용량</th><td>300A</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="equipment-item" style="display:flex;gap:32px;align-items:flex-start;background:#f8fafc;border-radius:12px;padding:28px;border:1px solid #e2e8f0;">
+    <img src="images/uploads/TIG WD MC_350A_대한용접기 1.png" alt="TIG WD MC 350A 대한용접기 1" style="width:320px;height:220px;object-fit:cover;border-radius:8px;flex-shrink:0;">
+    <div>
+      <span style="display:inline-block;background:#e8f5e9;color:#2e7d32;font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;margin-bottom:12px;">TIG WELDING</span>
+      <h3 style="font-size:18px;font-weight:700;margin-bottom:8px;">TIG WD MC 350A</h3>
+      <table class="info-table">
+        <tr><th>장비명</th><td>TIG WD MC</td></tr>
+        <tr><th>제조사</th><td>대한용접기</td></tr>
+        <tr><th>용량</th><td>350A</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="equipment-item" style="display:flex;gap:32px;align-items:flex-start;background:#f8fafc;border-radius:12px;padding:28px;border:1px solid #e2e8f0;">
+    <img src="images/uploads/TIG WD MC_350A_대한용접기.png" alt="TIG WD MC 350A 대한용접기" style="width:320px;height:220px;object-fit:cover;border-radius:8px;flex-shrink:0;">
+    <div>
+      <span style="display:inline-block;background:#e8f5e9;color:#2e7d32;font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;margin-bottom:12px;">TIG WELDING</span>
+      <h3 style="font-size:18px;font-weight:700;margin-bottom:8px;">TIG WD MC 350A</h3>
+      <table class="info-table">
+        <tr><th>장비명</th><td>TIG WD MC</td></tr>
+        <tr><th>제조사</th><td>대한용접기</td></tr>
+        <tr><th>용량</th><td>350A</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="equipment-item" style="display:flex;gap:32px;align-items:flex-start;background:#f8fafc;border-radius:12px;padding:28px;border:1px solid #e2e8f0;">
+    <img src="images/uploads/TIG WD MC_500A_대한용접기.png" alt="TIG WD MC 500A 대한용접기" style="width:320px;height:220px;object-fit:cover;border-radius:8px;flex-shrink:0;">
+    <div>
+      <span style="display:inline-block;background:#e8f5e9;color:#2e7d32;font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;margin-bottom:12px;">TIG WELDING</span>
+      <h3 style="font-size:18px;font-weight:700;margin-bottom:8px;">TIG WD MC 500A</h3>
+      <table class="info-table">
+        <tr><th>장비명</th><td>TIG WD MC</td></tr>
+        <tr><th>제조사</th><td>대한용접기</td></tr>
+        <tr><th>용량</th><td>500A</td></tr>
+      </table>
+    </div>
+  </div>
+
+</div>
+
+<!-- 레이저 용접기 -->
+<h3 style="font-size:16px;font-weight:700;margin:48px 0 20px;padding-bottom:10px;border-bottom:2px solid #e2e8f0;">레이저 용접기</h3>
+<div class="equipment-list" style="display:flex;flex-direction:column;gap:32px;">
+
+  <div class="equipment-item" style="display:flex;gap:32px;align-items:flex-start;background:#f8fafc;border-radius:12px;padding:28px;border:1px solid #e2e8f0;">
+    <img src="images/uploads/LASER WD MC_1.5KW_레이저 포커스 1.png" alt="LASER WD MC 1.5KW 레이저 포커스 1" style="width:320px;height:220px;object-fit:cover;border-radius:8px;flex-shrink:0;">
+    <div>
+      <span style="display:inline-block;background:#e8f0fe;color:#1a56db;font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;margin-bottom:12px;">LASER WELDING</span>
+      <h3 style="font-size:18px;font-weight:700;margin-bottom:8px;">LASER WD MC 1.5KW</h3>
+      <table class="info-table">
+        <tr><th>장비명</th><td>LASER WD MC</td></tr>
+        <tr><th>제조사</th><td>레이저 포커스</td></tr>
+        <tr><th>출력</th><td>1.5KW</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="equipment-item" style="display:flex;gap:32px;align-items:flex-start;background:#f8fafc;border-radius:12px;padding:28px;border:1px solid #e2e8f0;">
+    <img src="images/uploads/LASER WD MC_1.5KW_레이저 포커스.png" alt="LASER WD MC 1.5KW 레이저 포커스" style="width:320px;height:220px;object-fit:cover;border-radius:8px;flex-shrink:0;">
+    <div>
+      <span style="display:inline-block;background:#e8f0fe;color:#1a56db;font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;margin-bottom:12px;">LASER WELDING</span>
+      <h3 style="font-size:18px;font-weight:700;margin-bottom:8px;">LASER WD MC 1.5KW</h3>
+      <table class="info-table">
+        <tr><th>장비명</th><td>LASER WD MC</td></tr>
+        <tr><th>제조사</th><td>레이저 포커스</td></tr>
+        <tr><th>출력</th><td>1.5KW</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="equipment-item" style="display:flex;gap:32px;align-items:flex-start;background:#f8fafc;border-radius:12px;padding:28px;border:1px solid #e2e8f0;">
+    <img src="images/uploads/LASER WD MC_2KW_라이트테크.png" alt="LASER WD MC 2KW 라이트테크" style="width:320px;height:220px;object-fit:cover;border-radius:8px;flex-shrink:0;">
+    <div>
+      <span style="display:inline-block;background:#e8f0fe;color:#1a56db;font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;margin-bottom:12px;">LASER WELDING</span>
+      <h3 style="font-size:18px;font-weight:700;margin-bottom:8px;">LASER WD MC 2KW</h3>
+      <table class="info-table">
+        <tr><th>장비명</th><td>LASER WD MC</td></tr>
+        <tr><th>제조사</th><td>라이트테크</td></tr>
+        <tr><th>출력</th><td>2KW</td></tr>
+      </table>
+    </div>
+  </div>
+
+</div>
+
+<!-- 기타 장비 -->
+<h3 style="font-size:16px;font-weight:700;margin:48px 0 20px;padding-bottom:10px;border-bottom:2px solid #e2e8f0;">기타 장비</h3>
+<div class="equipment-list" style="display:flex;flex-direction:column;gap:32px;">
+
+  <div class="equipment-item" style="display:flex;gap:32px;align-items:flex-start;background:#f8fafc;border-radius:12px;padding:28px;border:1px solid #e2e8f0;">
+    <img src="images/uploads/DRY OVEN_대창용접기.png" alt="DRY OVEN 대창용접기" style="width:320px;height:220px;object-fit:cover;border-radius:8px;flex-shrink:0;">
+    <div>
+      <span style="display:inline-block;background:#f3e8ff;color:#6b21a8;font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;margin-bottom:12px;">기타장비</span>
+      <h3 style="font-size:18px;font-weight:700;margin-bottom:8px;">DRY OVEN</h3>
+      <table class="info-table">
+        <tr><th>장비명</th><td>DRY OVEN</td></tr>
+        <tr><th>제조사</th><td>대창용접기</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="equipment-item" style="display:flex;gap:32px;align-items:flex-start;background:#f8fafc;border-radius:12px;padding:28px;border:1px solid #e2e8f0;">
+    <img src="images/uploads/PORTABLE SPOT WD_100KVA&286KVA_조흥전기.png" alt="PORTABLE SPOT WD 조흥전기" style="width:320px;height:220px;object-fit:cover;border-radius:8px;flex-shrink:0;">
+    <div>
+      <span style="display:inline-block;background:#f3e8ff;color:#6b21a8;font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;margin-bottom:12px;">기타장비</span>
+      <h3 style="font-size:18px;font-weight:700;margin-bottom:8px;">PORTABLE SPOT WD 100KVA&amp;286KVA</h3>
+      <table class="info-table">
+        <tr><th>장비명</th><td>PORTABLE SPOT WD</td></tr>
+        <tr><th>제조사</th><td>조흥전기</td></tr>
+        <tr><th>용량</th><td>100KVA &amp; 286KVA</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="equipment-item" style="display:flex;gap:32px;align-items:flex-start;background:#f8fafc;border-radius:12px;padding:28px;border:1px solid #e2e8f0;">
+    <img src="images/uploads/SERIES WD_500A.png" alt="SERIES WD 500A" style="width:320px;height:220px;object-fit:cover;border-radius:8px;flex-shrink:0;">
+    <div>
+      <span style="display:inline-block;background:#f3e8ff;color:#6b21a8;font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;margin-bottom:12px;">기타장비</span>
+      <h3 style="font-size:18px;font-weight:700;margin-bottom:8px;">SERIES WD 500A</h3>
+      <table class="info-table">
+        <tr><th>장비명</th><td>SERIES WD</td></tr>
+        <tr><th>용량</th><td>500A</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="equipment-item" style="display:flex;gap:32px;align-items:flex-start;background:#f8fafc;border-radius:12px;padding:28px;border:1px solid #e2e8f0;">
+    <img src="images/uploads/SPOT WD MC_100KVA&286KVA_조흥기계.png" alt="SPOT WD MC 조흥기계" style="width:320px;height:220px;object-fit:cover;border-radius:8px;flex-shrink:0;">
+    <div>
+      <span style="display:inline-block;background:#f3e8ff;color:#6b21a8;font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;margin-bottom:12px;">기타장비</span>
+      <h3 style="font-size:18px;font-weight:700;margin-bottom:8px;">SPOT WD MC 100KVA&amp;286KVA</h3>
+      <table class="info-table">
+        <tr><th>장비명</th><td>SPOT WD MC</td></tr>
+        <tr><th>제조사</th><td>조흥기계</td></tr>
+        <tr><th>용량</th><td>100KVA &amp; 286KVA</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="equipment-item" style="display:flex;gap:32px;align-items:flex-start;background:#f8fafc;border-radius:12px;padding:28px;border:1px solid #e2e8f0;">
+    <img src="images/uploads/TAPPING MC.png" alt="TAPPING MC" style="width:320px;height:220px;object-fit:cover;border-radius:8px;flex-shrink:0;">
+    <div>
+      <span style="display:inline-block;background:#f3e8ff;color:#6b21a8;font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;margin-bottom:12px;">기타장비</span>
+      <h3 style="font-size:18px;font-weight:700;margin-bottom:8px;">TAPPING MC</h3>
+      <table class="info-table">
+        <tr><th>장비명</th><td>TAPPING MC</td></tr>
+      </table>
+    </div>
+  </div>
+
+</div>
+
+<!-- 절곡기 / 절단기 -->
+<h3 style="font-size:16px;font-weight:700;margin:48px 0 20px;padding-bottom:10px;border-bottom:2px solid #e2e8f0;">절곡기 / 절단기</h3>
+<div class="equipment-list" style="display:flex;flex-direction:column;gap:32px;">
+
+  <div class="equipment-item" style="display:flex;gap:32px;align-items:flex-start;background:#f8fafc;border-radius:12px;padding:28px;border:1px solid #e2e8f0;">
+    <img src="images/uploads/절곡기(BENDING MC)_9 X 1700L_대인기계.png" alt="절곡기 9X1700L 대인기계" style="width:320px;height:220px;object-fit:cover;border-radius:8px;flex-shrink:0;">
+    <div>
+      <span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;margin-bottom:12px;">BENDING MC</span>
+      <h3 style="font-size:18px;font-weight:700;margin-bottom:8px;">절곡기 9 X 1700L</h3>
+      <table class="info-table">
+        <tr><th>장비명</th><td>절곡기 (BENDING MC)</td></tr>
+        <tr><th>제조사</th><td>대인기계</td></tr>
+        <tr><th>규격</th><td>9 X 1700L</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="equipment-item" style="display:flex;gap:32px;align-items:flex-start;background:#f8fafc;border-radius:12px;padding:28px;border:1px solid #e2e8f0;">
+    <img src="images/uploads/절곡기(BENDING MC)_9 X 4000L_국도기계.png" alt="절곡기 9X4000L 국도기계" style="width:320px;height:220px;object-fit:cover;border-radius:8px;flex-shrink:0;">
+    <div>
+      <span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;margin-bottom:12px;">BENDING MC</span>
+      <h3 style="font-size:18px;font-weight:700;margin-bottom:8px;">절곡기 9 X 4000L</h3>
+      <table class="info-table">
+        <tr><th>장비명</th><td>절곡기 (BENDING MC)</td></tr>
+        <tr><th>제조사</th><td>국도기계</td></tr>
+        <tr><th>규격</th><td>9 X 4000L</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="equipment-item" style="display:flex;gap:32px;align-items:flex-start;background:#f8fafc;border-radius:12px;padding:28px;border:1px solid #e2e8f0;">
+    <img src="images/uploads/절곡기(BENDING MC)_9 X 6000L_국도기계.png" alt="절곡기 9X6000L 국도기계" style="width:320px;height:220px;object-fit:cover;border-radius:8px;flex-shrink:0;">
+    <div>
+      <span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;margin-bottom:12px;">BENDING MC</span>
+      <h3 style="font-size:18px;font-weight:700;margin-bottom:8px;">절곡기 9 X 6000L</h3>
+      <table class="info-table">
+        <tr><th>장비명</th><td>절곡기 (BENDING MC)</td></tr>
+        <tr><th>제조사</th><td>국도기계</td></tr>
+        <tr><th>규격</th><td>9 X 6000L</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="equipment-item" style="display:flex;gap:32px;align-items:flex-start;background:#f8fafc;border-radius:12px;padding:28px;border:1px solid #e2e8f0;">
+    <img src="images/uploads/절곡기(BENDING MC)_9T X 1660L_대인기계.png" alt="절곡기 9TX1660L 대인기계" style="width:320px;height:220px;object-fit:cover;border-radius:8px;flex-shrink:0;">
+    <div>
+      <span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;margin-bottom:12px;">BENDING MC</span>
+      <h3 style="font-size:18px;font-weight:700;margin-bottom:8px;">절곡기 9T X 1660L</h3>
+      <table class="info-table">
+        <tr><th>장비명</th><td>절곡기 (BENDING MC)</td></tr>
+        <tr><th>제조사</th><td>대인기계</td></tr>
+        <tr><th>규격</th><td>9T X 1660L</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="equipment-item" style="display:flex;gap:32px;align-items:flex-start;background:#f8fafc;border-radius:12px;padding:28px;border:1px solid #e2e8f0;">
+    <img src="images/uploads/절곡기(BENDING MC)_9T X 2550L_대인기계.png" alt="절곡기 9TX2550L 대인기계" style="width:320px;height:220px;object-fit:cover;border-radius:8px;flex-shrink:0;">
+    <div>
+      <span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;margin-bottom:12px;">BENDING MC</span>
+      <h3 style="font-size:18px;font-weight:700;margin-bottom:8px;">절곡기 9T X 2550L</h3>
+      <table class="info-table">
+        <tr><th>장비명</th><td>절곡기 (BENDING MC)</td></tr>
+        <tr><th>제조사</th><td>대인기계</td></tr>
+        <tr><th>규격</th><td>9T X 2550L</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="equipment-item" style="display:flex;gap:32px;align-items:flex-start;background:#f8fafc;border-radius:12px;padding:28px;border:1px solid #e2e8f0;">
+    <img src="images/uploads/절곡기(BENDING MC)_20T X 4000L_일우기계산업.png" alt="절곡기 20TX4000L 일우기계산업" style="width:320px;height:220px;object-fit:cover;border-radius:8px;flex-shrink:0;">
+    <div>
+      <span style="display:inline-block;background:#fef3c7;color:#92400e;font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;margin-bottom:12px;">BENDING MC</span>
+      <h3 style="font-size:18px;font-weight:700;margin-bottom:8px;">절곡기 20T X 4000L</h3>
+      <table class="info-table">
+        <tr><th>장비명</th><td>절곡기 (BENDING MC)</td></tr>
+        <tr><th>제조사</th><td>일우기계산업</td></tr>
+        <tr><th>규격</th><td>20T X 4000L</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="equipment-item" style="display:flex;gap:32px;align-items:flex-start;background:#f8fafc;border-radius:12px;padding:28px;border:1px solid #e2e8f0;">
+    <img src="images/uploads/절단기(SHEARING MC)_9T X 3000L_대인기계.png" alt="절단기 9TX3000L 대인기계" style="width:320px;height:220px;object-fit:cover;border-radius:8px;flex-shrink:0;">
+    <div>
+      <span style="display:inline-block;background:#fee2e2;color:#991b1b;font-size:12px;font-weight:600;padding:4px 10px;border-radius:20px;margin-bottom:12px;">SHEARING MC</span>
+      <h3 style="font-size:18px;font-weight:700;margin-bottom:8px;">절단기 9T X 3000L</h3>
+      <table class="info-table">
+        <tr><th>장비명</th><td>절단기 (SHEARING MC)</td></tr>
+        <tr><th>제조사</th><td>대인기계</td></tr>
+        <tr><th>규격</th><td>9T X 3000L</td></tr>
+      </table>
+    </div>
+  </div>
+
+</div>
+
+</div>
+
 <footer>
   <div class="footer-inner">
     <div class="footer-grid">
       <div class="footer-info">
         <a class="logo" href="index.html" style="display:flex;margin-bottom:16px">
-          <img src="images/logo-mark.png" alt="현성기업" style="width:36px;height:36px;object-fit:contain;background:white;border-radius:4px;padding:2px;margin-right:10px">
-          <div class="logo-text"><span class="en">HYUN SUNG</span><span class="kr">현성기업</span></div>
+          <div class="logo-text" style="margin-left:12px"><span class="en">HYUN SUNG</span><span class="kr">현성기업</span></div>
         </a>
-        <p style="margin-top:16px">대표: 최석림 | 사업자번호: 606-81-14505<br>경상남도 김해시 진례면 고모로180번길 47-36<br>TEL: 055-345-0082 | FAX: 055-345-0084</p>
+        <p style="margin-top:16px">대표: 최석림 | 사업자번호: 606-81-14505<br>경상남도 김해시 진례면 고모로180번길 47-36<br>TEL: 055-345-0082 | FAX: 055-345-0084<br>E-mail: hs@hskiup.co.kr</p>
       </div>
       <div class="footer-col"><h5>회사소개</h5>
         <a href="company.html">인사말</a><a href="company-cert.html">주요인증서현황</a>
@@ -124,40 +411,22 @@
       </div>
       <div class="footer-col"><h5>제품/장비</h5>
         <a href="product-rail.html">철도차량 부품</a><a href="product-defense.html">방산 부품</a>
-        <a href="product-plant.html">산업플랜트</a>
+        <a href="product-plant.html">산업플랜트</a><a href="equipment-press.html">프레스</a>
       </div>
       <div class="footer-col"><h5>고객지원</h5>
-        <a href="cyber.html">사이버신문고</a><a href="recruit.html">인재채용</a>
-        <a href="contact.html">문의하기</a>
+        <a href="ethics.html">윤리경영</a><a href="esg.html">ESG경영</a>
+        <a href="recruit.html">인재채용</a><a href="contact.html">문의하기</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>Copyright &copy; Hyun Sung Co., Ltd. All Rights Reserved.</span>
+      <span>Copyright © HYUN SUNG Co., Ltd. All Rights Reserved.</span>
       <a href="/admin" target="_blank">ADMIN</a>
     </div>
   </div>
 </footer>
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 <script>
-fetch('/content/photos-welding.json')
-  .then(r => r.json())
-  .then(data => {
-    document.getElementById('intro-text').textContent = data.intro || '다양한 용접 장비와 기타 제조 설비를 보유합니다.';
-    var grid = document.getElementById('photo-grid');
-    if (!data.photos || data.photos.length === 0) {
-      grid.innerHTML = '<div class="empty-msg">📷 관리자 페이지에서 사진을 추가해주세요.</div>';
-      return;
-    }
-    grid.innerHTML = data.photos.map(function(p) {
-      return '<div class="photo-item">' +
-        '<img src="' + p.image + '" alt="' + (p.caption||'용접 및 기타장비') + '" onerror="this.parentElement.style.display='none'">' +
-        (p.caption ? '<div class="photo-caption">' + p.caption + '</div>' : '') +
-        '</div>';
-    }).join('');
-  })
-  .catch(function() {
-    document.getElementById('intro-text').textContent = '다양한 용접 장비와 기타 제조 설비를 보유합니다.';
-    document.getElementById('photo-grid').innerHTML = '<div class="empty-msg">📷 관리자 페이지에서 사진을 추가해주세요.</div>';
-  });
+if(window.netlifyIdentity){window.netlifyIdentity.on("init",u=>{if(!u){window.netlifyIdentity.on("login",()=>{document.location.href="/admin/";});}});}
 </script>
-</body>
-</html>
+<script src="/mobile.js?v=20" defer></script>
+</body></html>
